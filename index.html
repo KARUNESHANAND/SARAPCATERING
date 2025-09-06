@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="SARAP Catering — Melbourne-based mass catering specialists for film, TV & large events. Book catering for sets, shoots and productions." />
+  <title>SARAP Catering — Film & Event Catering | Melbourne</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="" crossorigin="anonymous" />
+  
+
+  <!-- Flatpickr (date picker) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+  <!-- Main CSS -->
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- SEO / Social -->
+  <meta property="og:title" content="SARAP Catering — Melbourne Film & Event Catering">
+  <meta property="og:description" content="Mass food catering for film shoots, commercials, corporate events and weddings." />
+</head>
+<body>
+  <!-- Sticky Nav -->
+  <!-- ===== Stylish Minimal Header (replace existing header) ===== -->
+<header id="siteHeader" class="site-header minimal">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="SARAP Catering home">
+      <span class="logo-text">SARAP Catering</span>
+    </a>
+
+    <nav id="mainNav" class="main-nav">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#booking" class="btn btn-primary book-pill">Book Now</a>
+
+      <!-- hamburger for mobile -->
+      <button id="mobileToggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+        <span class="hamburger">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+    </div>
+  </div>
+</header>
+<!-- ===== end header ===== -->
+
+  <!-- Hero with autoplay video -->
+  <section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="assets/video/hero-loop.mp4" type="video/mp4" />
+      <!-- fallback image -->
+      Your browser does not support the video tag.
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+      <h1>Feeding Melbourne's film sets & events</h1>
+      <p>Mass catering tailored for film & TV productions, corporate functions and large-scale events — reliable, on-time, production-friendly.</p>
+
+      <div class="hero-ctas">
+        <a href="#menu" class="btn btn-outline">View Menu</a>
+        <button class="btn btn-primary" id="bookNowHero">Book Now</button>
+      </div>
+
+      <ul class="hero-stats">
+        <li><strong>100+</strong> Shoots catered</li>
+        <li><strong>500k+</strong> Meals served</li>
+        <li><strong>50+</strong> People per event</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <!-- ===== What We Do Section ===== -->
+<section id="services" class="section services container">
+  <header class="section-header">
+    <h2>What We Do</h2>
+    <p>Specialist catering for film &amp; TV, weddings, corporate events, and outdoor productions — scalable, hygienic, and crew-friendly.</p>
+  </header>
+
+  <div class="services-grid">
+    <!-- Service card -->
+    <div class="service-card">
+      <div class="icon-wrap"><i class="fas fa-video"></i></div>
+      <h3>Film &amp; TV Catering</h3>
+      <p>Flexible on-site kitchens, early call breakfasts, lunches, and craft services tailored to your shooting schedule.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon-wrap"><i class="fas fa-building"></i></div>
+      <h3>Corporate &amp; Commercial</h3>
+      <p>Buffets, plated service, and corporate canapés for meetings, launches, and conferences with strict timelines.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon-wrap"><i class="fas fa-heart"></i></div>
+      <h3>Weddings &amp; Private</h3>
+      <p>Menus tailored to your taste and budget — full service from set-up to clean-up for weddings and private functions.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="icon-wrap"><i class="fas fa-truck"></i></div>
+      <h3>Food Trucks &amp; Outdoor</h3>
+      <p>Mobile kitchens and food-truck setups for remote locations and large outdoor film shoots.</p>
+    </div>
+  </div>
+</section>
+<!-- ===== End What We Do Section ===== -->
+
+  <!-- Perfect for every industry -->
+<!-- Industry section — improved -->
+<section id="industries" class="section industries container" aria-label="Industries we serve">
+  <header class="industries-head">
+    <h2>Perfect for Every Industry</h2>
+    <p class="sub">Scaled catering solutions tailored to production sets, corporate events, festivals and large scale food prep.</p>
+  </header>
+
+  <div class="industry-grid" role="list">
+    <button class="industry-card" role="listitem" aria-label="Corporate Catering">
+      <span class="ic"><i class="fas fa-briefcase"></i></span>
+      <span class="label">Corporate Catering</span>
+    </button>
+
+    <button class="industry-card" role="listitem" aria-label="Function & Event Caterers">
+      <span class="ic"><i class="fas fa-users"></i></span>
+      <span class="label">Function & Event Caterers</span>
+    </button>
+
+    <button class="industry-card" role="listitem" aria-label="On-site Catering">
+      <span class="ic"><i class="fas fa-truck"></i></span>
+      <span class="label">On-site Catering</span>
+    </button>
+
+    <button class="industry-card" role="listitem" aria-label="Restaurants & Food Chains">
+      <span class="ic"><i class="fas fa-utensils"></i></span>
+      <span class="label">Restaurants & Food Chains</span>
+    </button>
+
+    <button class="industry-card" role="listitem" aria-label="Large-scale Food Preparation">
+      <span class="ic"><i class="fas fa-box"></i></span>
+      <span class="label">Large-scale Preparation</span>
+    </button>
+
+    <button class="industry-card" role="listitem" aria-label="Food Trucks">
+      <span class="ic"><i class="fas fa-shuttle-van"></i></span>
+      <span class="label">Food Trucks</span>
+    </button>
+  </div>
+</section>
+
+<!-- Function Rooms & Catering Types -->
+<!-- Packages (updated markup) -->
+<section id="packages" class="section packages container">
+  <h2>SARAP Catering Packages</h2>
+  <p class="lead">Choose a package that fits your budget and event. All menus can be customized with vegetarian and dietary options.</p>
+
+  <div class="package-grid" role="list">
+    <article class="package-card" role="listitem" tabindex="0" aria-labelledby="pkg-bronze">
+      <div class="pkg-head">
+        <h3 id="pkg-bronze">Bronze Pack</h3>
+        <div class="pkg-price">$25 <span class="per">PP</span></div>
+      </div>
+      <ul class="pkg-list">
+        <li>2 Entrées</li>
+        <li>3 Main Curries </li>
+        <li>Rice + Naan or Roti</li>
+        <li>1 Dessert</li>
+      </ul>
+      <div class="pkg-cta">
+        <button class="btn btn-outline small" data-package="Bronze Pack">Select</button>
+      </div>
+    </article>
+
+    <article class="package-card" role="listitem" tabindex="0" aria-labelledby="pkg-silver">
+      <div class="pkg-head">
+        <h3 id="pkg-silver">Silver Pack</h3>
+        <div class="pkg-price">$30 <span class="per">PP</span></div>
+      </div>
+      <ul class="pkg-list">
+        <li>3 Entrées</li>
+        <li>3 Main Curries</li>
+        <li>Rice + Butter Naan</li>
+        <li>1 Dessert</li>
+      </ul>
+      <div class="pkg-cta">
+        <button class="btn btn-outline small" data-package="Silver Pack">Select</button>
+      </div>
+    </article>
+
+    <article class="package-card" role="listitem" tabindex="0" aria-labelledby="pkg-gold">
+      <div class="pkg-head">
+        <h3 id="pkg-gold">Gold Pack</h3>
+        <div class="pkg-price">$36 <span class="per">PP</span></div>
+      </div>
+      <ul class="pkg-list">
+        <li>4 Entrées</li>
+        <li>4 Main Curries</li>
+        <li>Pulao Rice + Roti</li>
+        <li>1 Dessert</li>
+      </ul>
+      <div class="pkg-cta">
+        <button class="btn btn-outline small" data-package="Gold Pack">Select</button>
+      </div>
+    </article>
+
+    <article class="package-card" role="listitem" tabindex="0" aria-labelledby="pkg-diamond">
+      <div class="pkg-head">
+        <h3 id="pkg-diamond">Diamond Pack</h3>
+        <div class="pkg-price">$44 <span class="per">PP</span></div>
+      </div>
+      <ul class="pkg-list">
+        <li>2 Appetizers</li>
+        <li>4 Entrées</li>
+        <li>4 Main Curries</li>
+        <li>Pulao Rice + Garlic Naan</li>
+        <li>1 Dessert</li>
+      </ul>
+      <div class="pkg-cta">
+        <button class="btn btn-outline small" data-package="Diamond Pack">Select</button>
+      </div>
+    </article>
+
+    <article class="package-card highlight" role="listitem" tabindex="0" aria-labelledby="pkg-platinum">
+      <div class="pkg-head">
+        <h3 id="pkg-platinum">Platinum Pack</h3>
+        <div class="pkg-price">$62 <span class="per">PP</span></div>
+      </div>
+      <ul class="pkg-list">
+        <li>3 Appetizers</li>
+        <li>5 Entrées</li>
+        <li>5 Main Curries</li>
+        <li>Pulao Rice + Butter Naan</li>
+        <li>2 Desserts</li>
+      </ul>
+      <div class="pkg-cta">
+        <button class="btn btn-primary small" data-package="Platinum Pack">Book Now</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+  <!-- Gallery with filters -->
+  <section id="gallery" class="section gallery container">
+    <div class="section-header">
+      <h2>Gallery</h2>
+      <p>Scenes from past shoots, production catering setups and corporate events.</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="food">Food</button>
+      <button class="filter-btn" data-filter="events">Events</button>
+      <button class="filter-btn" data-filter="bts">Behind-the-scenes</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Example card -->
+      <div class="gallery-item" data-category="food">
+        <img src="assets\images\dish1.avif" alt="Plated meal">
+        <div class="caption">Plated lunch set for a crew</div>
+      </div>
+
+      <div class="gallery-item" data-category="events">
+        <img src="assets\images\dish2.avif" alt="Event buffet">
+        <div class="caption">Buffet layout for a corporate launch</div>
+      </div>
+
+      <div class="gallery-item" data-category="bts">
+        <img src="assets\images\team.avif" alt="Behind the scenes kitchen">
+        <div class="caption">Our crew prepping on-site</div>
+      </div>
+
+      <div class="gallery-item" data-category="food">
+        <img src="assets\images\dessert.avif" alt="Dessert table">
+        <div class="caption">Dessert station for wrap party</div>
+      </div>
+
+      <div class="gallery-item" data-category="events">
+        <img src="assets\images\dish3.avif" alt="Food truck">
+        <div class="caption">Food truck service for remote shoot</div>
+      </div>
+
+      <div class="gallery-item" data-category="bts">
+        <img src="assets\images\dish4.avif" alt="Crew catering service">
+        <div class="caption">Crew meal distribution</div>
+      </div>
+    </div>
+  </section>
+
+<!-- ===== Booking Section ===== -->
+<section id="booking" class="section booking container">
+  <div class="booking-grid">
+    
+    <!-- Left: Form -->
+    <div class="booking-form-wrap">
+      <h2>Book SARAP Catering</h2>
+      <p class="sub">Tell us about your event — we’ll get back with availability & a tailored quote.</p>
+
+      <form id="bookingForm" class="booking-form" action="php/send-booking.php" method="POST">
+        <div class="form-row">
+          <div class="form-field">
+            <i class="fas fa-user"></i>
+            <input type="text" name="name" required>
+            <label>Full Name</label>
+          </div>
+          <div class="form-field">
+            <i class="fas fa-envelope"></i>
+            <input type="email" name="email" required>
+            <label>Email</label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <i class="fas fa-phone"></i>
+            <input type="tel" name="phone" required>
+            <label>Phone</label>
+          </div>
+          <div class="form-field">
+            <i class="fas fa-list"></i>
+            <!-- Custom select (replace the select element) -->
+<div class="form-field custom-select" data-name="event_type" aria-haspopup="listbox" aria-expanded="false">
+  <i class="fas fa-list"></i>
+  <button type="button" class="cs-toggle" aria-labelledby="cs-label" id="cs-toggle">
+    <span id="cs-label" class="cs-value">Select event type</span>
+    <span class="cs-caret" aria-hidden="true">▾</span>
+  </button>
+
+  <ul class="cs-options" role="listbox" tabindex="-1" aria-labelledby="cs-label">
+    <li role="option" data-value="" class="cs-option placeholder" aria-selected="true">Select event type</li>
+    <li role="option" data-value="wedding" class="cs-option">Wedding</li>
+    <li role="option" data-value="film" class="cs-option">Film / TV Shoot</li>
+    <li role="option" data-value="corporate" class="cs-option">Corporate Event</li>
+    <li role="option" data-value="outdoor" class="cs-option">Outdoor Catering</li>
+    <li role="option" data-value="other" class="cs-option">Other</li>
+  </ul>
+
+  <!-- hidden input for form submit -->
+  <input type="hidden" name="event_type" value="">
+  <label>Event Type</label>
+</div>
+
+
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <i class="fas fa-calendar-alt"></i>
+            <input type="date" name="event_date" required>
+            <label>Event Date</label>
+          </div>
+          <div class="form-field">
+            <i class="fas fa-users"></i>
+            <input type="number" name="guests" min="20" required>
+            <label>Guest Count (approx.)</label>
+          </div>
+        </div>
+
+        <div class="form-row full">
+          <div class="form-field textarea">
+            <i class="fas fa-edit"></i>
+            <textarea name="details" rows="4" placeholder="Event details, location, special requests"></textarea>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-submit">Send Booking Request</button>
+          <button type="reset" class="btn-reset">Reset</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Right: Info -->
+    <aside class="booking-info">
+      <h3>Why choose SARAP?</h3>
+      <ul>
+        <li><i class="fas fa-check-circle"></i> Production-savvy catering with tight call-times</li>
+        <li><i class="fas fa-check-circle"></i> Hygiene & temp-controlled delivery</li>
+        <li><i class="fas fa-check-circle"></i> Flexible menus & dietary options</li>
+        <li><i class="fas fa-check-circle"></i> Experienced crew with film set protocols</li>
+      </ul>
+
+      <div class="contact-mini">
+        <h4>Melbourne, Australia</h4>
+        <p>Email: <a href="mailto:info@sarapcatering.com">info@sarapcatering.com</a></p>
+        <p>Phone: <a href="tel:+61390000000">+61 3 9000 0000</a></p>
+      </div>
+    </aside>
+  </div>
+</section>
+<!-- ===== End Booking Section ===== -->
+
+  <!-- Testimonials -->
+  <!-- ===== Testimonials Section ===== -->
+<section id="testimonials" class="section testimonials container">
+  <header class="section-header">
+    <h2>What production teams say</h2>
+  </header>
+
+  <div class="swiper testimonial-swiper">
+    <div class="swiper-wrapper">
+      <!-- Testimonial card -->
+      <div class="swiper-slide testimonial-card">
+        <i class="fas fa-quote-left quote-icon"></i>
+        <p>"SARAP fed our crew for a 10-day shoot — punctual, professional and the food kept morale high."</p>
+        <h4>Production Manager</h4>
+        <span>Indie Feature</span>
+      </div>
+
+      <div class="swiper-slide testimonial-card">
+        <i class="fas fa-quote-left quote-icon"></i>
+        <p>"Great dietary options and the team handled location changes with ease."</p>
+        <h4>Line Producer</h4>
+        <span>Commercial Shoot</span>
+      </div>
+
+      <div class="swiper-slide testimonial-card">
+        <i class="fas fa-quote-left quote-icon"></i>
+        <p>"The plated service for our wrap party was elegant and hassle-free."</p>
+        <h4>Event Coordinator</h4>
+        <span>Corporate Gala</span>
+      </div>
+
+      <div class="swiper-slide testimonial-card">
+        <i class="fas fa-quote-left quote-icon"></i>
+        <p>"Super flexible crew — adjusted menus for last-minute script changes and long night shoots."</p>
+        <h4>Assistant Director</h4>
+        <span>TV Series</span>
+      </div>
+
+      <div class="swiper-slide testimonial-card">
+        <i class="fas fa-quote-left quote-icon"></i>
+        <p>"The food truck setup kept the cast and crew fueled during outdoor filming. Efficient and tasty!"</p>
+        <h4>Production Coordinator</h4>
+        <span>Outdoor Shoot</span>
+      </div>
+
+      <!-- Add more testimonials here -->
+    </div>
+
+    <!-- Pagination & navigation -->
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+</section>
+<!-- ===== End Testimonials Section ===== -->
+
+
+ <!-- ===== Map Section (REPLACE OLD MAP SECTION WITH THIS) ===== -->
+<section id="map-section" class="section map-section container" aria-label="SARAP Catering location">
+  <div class="map-grid">
+    <!-- LEFT: map container - contains both API canvas and iframe fallback -->
+    <div class="map-box" role="region" aria-label="SARAP Catering map">
+      <!-- interactive map target (Google API will render here) -->
+      <div id="mapCanvas" tabindex="0" aria-hidden="true"></div>
+
+      <!-- iframe fallback (hidden by default; JS will show only when needed) -->
+      <iframe id="mapIframe" title="SARAP Catering map (fallback)"
+              src="https://www.google.com/maps?q=-37.8136,144.9631&hl=en&z=14&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- RIGHT: contact / info panel -->
+    <aside class="map-info" aria-label="Contact details">
+      <h3>Visit SARAP Catering</h3>
+      <p><strong>SARAP Catering</strong><br>Melbourne CBD, Australia</p>
+
+      <p><strong>Phone:</strong> <a href="tel:+61390000000">+61 3 9000 0000</a><br>
+      <strong>Email:</strong> <a href="mailto:info@sarapcatering.com">info@sarapcatering.com</a></p>
+
+      <p><a id="openInMaps" href="https://www.google.com/maps/dir/?api=1&destination=-37.8136,144.9631" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </aside>
+  </div>
+</section>
+<!-- ===== End Map Section ===== -->
+ 
+
+  <!-- Footer / Contact -->
+  <!-- ===== Footer: classy SARAP Catering ===== -->
+<!-- ===== Footer (replace existing footer) ===== -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-top container">
+    <div class="footer-brand">
+      <a class="brand" href="/" aria-label="SARAP Catering home">SARAP Catering</a>
+      <p class="brand-tag">Expert production & event catering across Melbourne. Reliable, scalable & crew-friendly.</p>
+      <div class="socials" aria-hidden="false">
+        <a href="#" aria-label="Instagram" class="social"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook" class="social"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="YouTube" class="social"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p class="muted">Melbourne, Australia</p>
+      <p><a href="mailto:info@sarapcatering.com">info@sarapcatering.com</a></p>
+      <p><a href="tel:+61390000000">+61 3 9000 0000</a></p>
+      <p class="small-muted">Open to production enquiries & long-term bookings.</p>
+    </div>
+
+    <div class="footer-news">
+      <h4>Newsletter</h4>
+      <p class="muted">Get catering tips, seasonal menus & production offers — no spam.</p>
+      <form id="newsletterForm" class="newsletter-form" action="#" method="POST">
+        <label class="visually-hidden" for="ft-email">Email</label>
+        <input id="ft-email" name="email" type="email" placeholder="Your email" required>
+        <button type="submit" class="btn-news">Subscribe</button>
+      </form>
+      <p class="tiny muted">We respect your privacy — unsubscribe anytime.</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom container">
+    <div class="copy">© <span id="currentYear"></span> SARAP Catering — Melbourne</div>
+    <div class="policy-links">
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+<!-- ===== end footer ===== -->
+
+
+  <!-- Floating quick Book button (mobile) -->
+  <a href="#booking" class="floating-book" aria-label="Quick Book">Book</a>
+
+  <!-- Lightbox for gallery -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button id="lightboxClose" class="lightbox-close"><i class="fa fa-times"></i></button>
+      <img id="lightboxImage" src="" alt="">
+      <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="js/script.js"></script>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Floating WhatsApp button -->
+<a href="https://wa.me/61390000000?text=Hi%20SARAP%20Catering%2C%20I%20would%20like%20to%20inquire%20about%20catering%20services." 
+   class="floating-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
